@@ -1,0 +1,21 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local artifacts that should never be committed
+*.log
+*.pcap
+*.cap
+*.har
+tmp/
+dist/
+build/
+
+# Installed toolchains / caches (in case someone runs things inside the repo)
+pentest-tools/
+go/
+.venv/
+venv/
+__pycache__/
